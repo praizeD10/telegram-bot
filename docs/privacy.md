@@ -93,6 +93,14 @@ The bot reads only public chain data. It does not hold signing keys or any crede
 - **No payment amounts**: Notification messages are formatted with amounts displayed, but amounts are not stored separately in files
 - **No Telegram user IDs**: User IDs may appear transiently in log lines (which are redacted) but are not persisted to disk
 
+## Privacy review mode for shareable archives
+
+Before sharing an event archive outside the operator's environment, run the privacy review mode. It scans local files offline and produces a deterministic findings report without modifying the input.
+
+The Markdown report escapes pipe characters and collapses line breaks in table cells. This keeps file names containing those characters from adding columns or rows to the shared report.
+
+The review reports redacted previews only; raw matched values are never echoed in the report.
+
 ## How to delete all stored data
 
 To fully reset the bot's state:
